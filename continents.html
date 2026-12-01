@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Geography | Continents</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="logo">World Geography Hub</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="continents.html" class="active">Continents</a></li>
+          <li><a href="countries-capitals.html">Countries &amp; Capitals</a></li>
+          <li><a href="geo-facts.html">Geo Facts</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="modeBtn" class="btn btn-alt">Switch Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="box">
+      <h1>Seven Continents Overview</h1>
+      <p>Filter the table below to inspect continent details and sample countries.</p>
+
+      <div class="toolbar">
+        <select id="continentFilter">
+          <option value="all">All Continents</option>
+          <option value="Asia">Asia</option>
+          <option value="Africa">Africa</option>
+          <option value="Europe">Europe</option>
+          <option value="North America">North America</option>
+          <option value="South America">South America</option>
+          <option value="Australia/Oceania">Australia/Oceania</option>
+          <option value="Antarctica">Antarctica</option>
+        </select>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Continent</th>
+            <th>Approx. Countries</th>
+            <th>Notable Feature</th>
+          </tr>
+        </thead>
+        <tbody id="continentRows"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Krashna Tripathi (BTTC26O1068) | Web Technology Lab (34261107)</p>[cite: 1, 4]
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

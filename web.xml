@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worldGeography course="34261107" student="Krashna Tripathi" rollNo="BTTC26O1068">
+  <place id="G01">
+    <continent>Asia</continent>
+    <country>India</country>
+    <capital>New Delhi</capital>
+    <region>South Asia</region>
+    <fact>Home to the Himalayas and the highest peak in the world lies on the Nepal-China border in the same range.</fact>
+  </place>
+  <place id="G02">
+    <continent>South America</continent>
+    <country>Brazil</country>
+    <capital>Brasilia</capital>
+    <region>South America</region>
+    <fact>Contains the largest share of the Amazon rainforest and the Amazon River basin.</fact>
+  </place>
+  <place id="G03">
+    <continent>Africa</continent>
+    <country>Egypt</country>
+    <capital>Cairo</capital>
+    <region>North Africa</region>
+    <fact>Links northeast Africa with the Middle East and sits along the lower Nile River.</fact>
+  </place>
+  <place id="G04">
+    <continent>Europe</continent>
+    <country>Switzerland</country>
+    <capital>Bern</capital>
+    <region>Central Europe</region>
+    <fact>Landlocked Alpine country known for mountain passes and four national languages.</fact>
+  </place>
+</worldGeography>

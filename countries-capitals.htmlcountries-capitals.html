@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Geography | Countries &amp; Capitals</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="logo">World Geography Hub</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="continents.html">Continents</a></li>
+          <li><a href="countries-capitals.html" class="active">Countries &amp; Capitals</a></li>
+          <li><a href="geo-facts.html">Geo Facts</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="modeBtn" class="btn btn-alt">Switch Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="box">
+      <h1>Countries and Capitals</h1>
+      <p>Search by country or capital name, or add a new pair to the list.</p>
+
+      <div class="toolbar">
+        <input type="text" id="countrySearch" placeholder="Search country or capital..." />
+        <input type="text" id="newCountry" placeholder="Country name" />
+        <input type="text" id="newCapital" placeholder="Capital city" />
+        <button type="button" id="addPairBtn" class="btn">Add Entry</button>
+      </div>
+
+      <p id="capMsg" class="msg"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Country</th>
+            <th>Capital</th>
+          </tr>
+        </thead>
+        <tbody id="capitalsBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Krashna Tripathi (BTTC26O1068) | Web Technology Lab (34261107)</p>[cite: 1, 4]
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

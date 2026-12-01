@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Geography | Quiz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <div class="logo">World Geography Hub</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="continents.html">Continents</a></li>
+          <li><a href="countries-capitals.html">Countries &amp; Capitals</a></li>
+          <li><a href="geo-facts.html">Geo Facts</a></li>
+          <li><a href="quiz.html" class="active">Quiz</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="modeBtn" class="btn btn-alt">Switch Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="box">
+      <h1>World Geography Quiz</h1>
+      <form id="geoQuizForm" novalidate>
+        <div style="margin-bottom: 12px;">
+          <label for="learnerName"><strong>Your Name:</strong></label><br />
+          <input type="text" id="learnerName" placeholder="Enter your name" />
+          <div id="learnerErr" class="err"></div>
+        </div>
+
+        <div style="margin-bottom: 12px;">
+          <label for="gq1"><strong>1. Which is the largest continent by land area?</strong></label><br />
+          <select id="gq1">
+            <option value="">-- Choose option --</option>
+            <option value="Africa">Africa</option>
+            <option value="Asia">Asia</option>
+            <option value="Europe">Europe</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 12px;">
+          <label for="gq2"><strong>2. What is the capital of Japan?</strong></label><br />
+          <select id="gq2">
+            <option value="">-- Choose option --</option>
+            <option value="Seoul">Seoul</option>
+            <option value="Beijing">Beijing</option>
+            <option value="Tokyo">Tokyo</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 12px;">
+          <label for="gq3"><strong>3. Which river basin holds the largest tropical rainforest?</strong></label><br />
+          <select id="gq3">
+            <option value="">-- Choose option --</option>
+            <option value="Amazon">Amazon</option>
+            <option value="Nile">Nile</option>
+            <option value="Danube">Danube</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Submit Quiz</button>
+      </form>
+
+      <p id="quizScoreMsg" class="msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Krashna Tripathi (BTTC26O1068) | Web Technology Lab (34261107)</p>[cite: 1, 4]
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
